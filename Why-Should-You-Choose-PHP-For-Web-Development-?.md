@@ -4,11 +4,10 @@ PHP was designed by Rasmus Lerdorf and was released in 1995. PHP was initially k
 PHP is used by many popular websites for social websites-Facebook and Digg, for blogs-Wordpress and Joomla, and Google, Yahoo, Rediff, Intel, flicker, Chegg, Slack, Tumblr, DailyMotion etc. and it is used by almost 80% websites available on the internet.
 
 **Syntax of PHP:** 
-                            <?php 
-                                       echo 'Hello World';
-                            ?>
+                           ` <?php `
+                                       `echo 'Hello World';`
+                            `?>`
 
-This flowchart diagram is shown below the basic architecture of a PHP web application and how the server handles the requests. 
 
 **Why should you use PHP?**
 
