@@ -21,7 +21,7 @@ PHP is used by many popular websites for social websites-Facebook and Digg, for 
 
 * PHP can perform system functions such as create, read, write, open and close them.
 * PHP can modify data in the database and can handle forms through add and delete.
-* You add, delete, modify elements within your database through PHP.
+* You can add, delete, modify elements within your database through PHP.
 * PHP allows you to locate cookies and set cookies.
 * PHP facilitate to restrict users to access a few pages of a website so that user can access only some pages.
 * PHP also used to encrypt data.
